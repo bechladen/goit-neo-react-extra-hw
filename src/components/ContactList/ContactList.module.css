@@ -1,0 +1,12 @@
+.list {
+  list-style: none;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, 320px);
+  justify-content: start;
+  gap: 12px;
+}
+
+.item {
+  width: 320px;
+}
+

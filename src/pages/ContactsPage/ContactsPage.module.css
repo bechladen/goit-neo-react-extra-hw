@@ -1,0 +1,23 @@
+.container {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 32px 16px 56px;
+}
+
+.title {
+  font-size: 44px;
+  line-height: 1.1;
+  margin-bottom: 20px;
+}
+
+.status {
+  margin: 12px 0;
+  font-weight: 600;
+}
+
+.error {
+  margin: 12px 0;
+  color: #b91c1c;
+  font-weight: 600;
+}
+

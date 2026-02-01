@@ -1,0 +1,15 @@
+.wrapper {
+  display: flex;
+  gap: 12px;
+}
+
+.link {
+  color: #111827;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.active {
+  text-decoration: underline;
+}
+

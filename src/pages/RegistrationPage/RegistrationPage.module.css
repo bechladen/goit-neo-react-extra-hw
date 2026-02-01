@@ -1,0 +1,11 @@
+.container {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 32px 16px 56px;
+}
+
+.title {
+  font-size: 34px;
+  margin-bottom: 14px;
+}
+

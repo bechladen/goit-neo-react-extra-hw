@@ -1,0 +1,50 @@
+.wrapper {
+  max-width: 360px;
+  padding: 12px;
+  border: 1px solid #111827;
+  border-radius: 4px;
+  margin-bottom: 18px;
+}
+
+.form {
+  display: grid;
+  gap: 16px;
+}
+
+.fieldGroup {
+  display: grid;
+  gap: 6px;
+}
+
+.label {
+  font-weight: 500;
+}
+
+.input {
+  height: 34px;
+  padding: 6px 10px;
+  border: 1px solid #111827;
+  border-radius: 4px;
+  outline: none;
+}
+
+.error {
+  color: #b91c1c;
+  font-size: 12px;
+  line-height: 1.2;
+}
+
+.btn {
+  justify-self: center;
+  height: 34px;
+  padding: 0 14px;
+  border: 1px solid #111827;
+  border-radius: 4px;
+  background: #f3f4f6;
+  cursor: pointer;
+}
+
+.btn:hover {
+  background: #e5e7eb;
+}
+
